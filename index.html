@@ -223,14 +223,14 @@ main{flex:1;display:flex;flex-direction:column;align-items:center;justify-conten
 .offer-desc{font-size:30px;color:var(--gray);line-height:1.35}
 .combo-badge{font-size:clamp(.6rem,.7vw,.72rem);font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:.18rem .45rem;border-radius:2rem;flex-shrink:0}
 @media(min-width:1800px){.combo-badge{font-size:clamp(.8rem,.9vw,1rem)}}
-.badge-hot{background:rgba(220,60,50,.85);color:#fff}
-.badge-new{background:rgba(34,197,94,.85);color:#fff}
-.badge-best{background:var(--gold);color:#000}
-.badge-veg{background:rgba(80,190,80,.85);color:#fff}
+.badge-hot{background:rgba(220,60,50,.85); font-size: 20px;color:#fff}
+.badge-new{background:rgba(34,197,94,.85); font-size: 20px;color:#fff}
+.badge-best{background:var(--gold);color:#000;font-size: 20px;}
+.badge-veg{background:rgba(80,190,80,.85); font-size: 20px; color:#fff}
 .offer-footer{display:flex;align-items:center;justify-content:space-between;padding:clamp(.28rem,.6vw,.5rem) clamp(.45rem,1vw,1rem) clamp(.35rem,.8vw,.6rem);border-top:1px solid rgba(255,255,255,.07);flex-shrink:0}
 .offer-price-row{display:flex;align-items:baseline;gap:.4rem;flex-wrap:wrap}
-.offer-new-price{font-size:var(--offer-price-size);font-weight:900;color:var(--gold)}
-.offer-old-price{font-size:clamp(.72rem,.85vw,.82rem);color:#6b7280;text-decoration:line-through}
+.offer-new-price{font-size:40px;font-weight:900;color:var(--gold)}
+.offer-old-price{font-size:30px;color:#6b7280;text-decoration:line-through}
 .offer-save-tag{font-size:clamp(.6rem,.65vw,.65rem);font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#000;background:var(--green);padding:.15rem .4rem;border-radius:2rem}
 .offer-dots{display:flex;gap:.4rem;justify-content:center;padding:clamp(.3rem,.4vh,.5rem) 0 clamp(.35rem,.45vh,.55rem);flex-shrink:0}
 .offer-dot{height:clamp(3px,.4vh,5px);border-radius:4px;background:rgba(255,255,255,.2);width:clamp(5px,.8vw,8px);transition:background .3s,width .3s;flex-shrink:0}
@@ -369,7 +369,7 @@ main{flex:1;display:flex;flex-direction:column;align-items:center;justify-conten
    Format: new Date('YYYY-MM-DDTHH:MM:SS')
    ══════════════════════════════════════ */
 (function goCountdown(){
-  const TARGET = new Date('2026-04-23T18:42:00');
+  const TARGET = new Date('2026-04-23T18:04:00');
 
   const screen  = document.getElementById('goScreen');
   const elD     = document.getElementById('cd-d');
