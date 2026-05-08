@@ -188,22 +188,15 @@ main{flex:1;display:flex;flex-direction:column;align-items:center;justify-conten
 @media(max-width:900px) and (min-height:800px) and (orientation:portrait){.text-panel{text-align:center;width:100%}}
 @media(min-width:901px) and (max-width:1200px) and (min-height:1600px) and (orientation:portrait){.text-panel{text-align:center;width:100%}}
 
-.stars{display:flex;align-items:center;justify-content:center;gap:.4rem;color:var(--gold);margin-bottom:clamp(.4rem,1.2vh,.9rem)}
-@media(min-width:760px){.stars{justify-content:flex-start}}
-@media(max-width:900px) and (min-height:800px) and (orientation:portrait){.stars{justify-content:center}}
-@media(min-width:901px) and (max-width:1200px) and (min-height:1600px) and (orientation:portrait){.stars{justify-content:center}}
-.stars svg{width:var(--stars-size);height:var(--stars-size)}
-.star-filled{fill:var(--gold);stroke:var(--gold)}
-.star-empty{fill:none;stroke:var(--gold)}
-.rating-text{font-size:var(--stars-size);font-weight:700}
 
-.dish-title{font-size:100px;font-weight:900;line-height:1;text-transform:uppercase;letter-spacing:-.04em;margin-bottom:clamp(.5rem,1.5vh,1.2rem)}
+
+.dish-title{font-size:80px;font-weight:900;line-height:1;text-transform:uppercase;letter-spacing:-.04em;margin-bottom:clamp(.5rem,1.5vh,1.2rem)}
 .dish-title span{display:block}
 .dish-desc{font-size:2rem;color:var(--gray);max-width:30rem;line-height:1.65;margin-left:50px}
 @media(min-width:760px){.dish-desc{margin-left:0}}
-.dish-price{font-size:var(--dish-price-size);font-weight:700;color:var(--gold)}
+.dish-price{font-size:70px;font-weight:700;color:var(--gold)}
 
-.img-panel{position:relative;width:650px;height:650px; margin-right:50px;margin-top:-100px;flex-shrink:0}
+.img-panel{position:relative;width:600px;height:600px; margin-right:50px;margin-top:-100px;flex-shrink:0}
 @media(max-width:900px) and (min-height:800px) and (orientation:portrait){.img-panel{width:min(92vw,640px);height:min(92vw,640px)}}
 @media(min-width:901px) and (max-width:1200px) and (min-height:1600px) and (orientation:portrait){.img-panel{width:min(88vw,940px);height:min(88vw,940px)}}
 
@@ -230,7 +223,7 @@ main{flex:1;display:flex;flex-direction:column;align-items:center;justify-conten
 .offer-footer{display:flex;align-items:center;justify-content:space-between;padding:clamp(.28rem,.6vw,.5rem) clamp(.45rem,1vw,1rem) clamp(.35rem,.8vw,.6rem);border-top:1px solid rgba(255,255,255,.07);flex-shrink:0}
 .offer-price-row{display:flex;align-items:baseline;gap:.4rem;flex-wrap:wrap}
 .offer-new-price{font-size:40px;font-weight:900;color:var(--gold)}
-.offer-old-price{font-size:30px;color:#6b7280;text-decoration:line-through}
+
 .offer-save-tag{font-size:clamp(.6rem,.65vw,.65rem);font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#000;background:var(--green);padding:.15rem .4rem;border-radius:2rem}
 .offer-dots{display:flex;gap:.4rem;justify-content:center;padding:clamp(.3rem,.4vh,.5rem) 0 clamp(.35rem,.45vh,.55rem);flex-shrink:0}
 .offer-dot{height:clamp(3px,.4vh,5px);border-radius:4px;background:rgba(255,255,255,.2);width:clamp(5px,.8vw,8px);transition:background .3s,width .3s;flex-shrink:0}
@@ -464,23 +457,43 @@ main{flex:1;display:flex;flex-direction:column;align-items:center;justify-conten
 /* ── Slides data ── */
 const DISHES=[
   {
-    type:"combo",name:"Today's Combo Offers",description:"Exclusive deals — today only!",
+    type:"combo",name:"Today's Combo Offers",description:"Exclusive deals",
     price:"",rating:0,
     combos:[
-      {name:"Biryani Feast",badge:"best",badgeLabel:"Best Value",desc:"Veg Biryani + Raita + Gulab Jamun",oldPrice:"₹420",newPrice:"₹299",save:"Save 29%",img:"images/combo.png"},
-      {name:"Pasta Combo",badge:"new",badgeLabel:"New",desc:"Creamy Pasta + Garlic Bread + Cold Coffee",oldPrice:"₹350",newPrice:"₹249",save:"Save 29%",img:"images/biryani.jpg"},
-      {name:"Green Thali",badge:"veg",badgeLabel:"Pure Veg",desc:"2 Rotis + Dal + Sabzi + Rice + Dessert",oldPrice:"₹280",newPrice:"₹199",save:"Save 29%",img:"images/frame-jpg.png"},
-      {name:"Spice Box",badge:"hot",badgeLabel:"Hot Deal",desc:"Paneer Masala + Naan + Lassi + Ice Cream",oldPrice:"₹480",newPrice:"₹349",save:"Save 27%",img:"https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600&auto=format&fit=crop&q=70"},
+      {name:"Chicken Biryani",desc:"Small - Medium - Large",newPrice:"₹149*",img:"images/combo.png"},
+      {name:"Mutton Biryani",desc:"Small   -   Medium   -   Large",newPrice:"₹249*",img:"images/biryani.jpg"},
+      {name:"Green Thali",desc:"Small   -   Medium   -   Large",newPrice:"₹239*",img:"images/frame-jpg.png"},
     ]
   },
    {
-        type: "video", name: "Chocolate Lava Cake", description: "Molten chocolate dessert",
-        media: "images/noodle.mp4", price: "₹120", rating: 5.0
+        type: "image", name: "Chicken Friedrice + chilly chicken",
+        media: "images/noodle.jpg", price: "₹299", 
       },
       {
-        type: "image", name: "Lava Cake Classic", description: "Our signature warm dessert",
-        media: "images/biryani.jpg", price: "₹130", rating: 4.9
-      }
+        type: "image", name: "Chicken noodels + dragon chicken",
+        media: "images/biryani.jpg", price: "₹339", 
+      },
+       {
+        type: "image", name: "butter naan + chicken butter masala",
+        media: "images/biryani.jpg", price: "₹249", 
+      },
+       {
+        type: "image", name: "naan  + tandoori quator",
+        media: "images/biryani.jpg", price: "₹199", 
+      },
+       {
+        type: "image", name: "veg firedrice + paneer manchurian",
+        media: "images/biryani.jpg", price: "₹229", 
+      },
+       {
+        type: "image", name: "mushroom firedrice + gobi manchurian",
+        media: "images/biryani.jpg", price: "₹229",
+      },
+       {
+        type: "image", name: "naan +half tandoori +chicken butter masala",
+        media: "images/biryani.jpg", price: "₹249",
+      },
+
 ];
 
 /* ── State ── */
@@ -524,7 +537,17 @@ function makeComboSlide(dish){
   function updateDots(idx){offerDotsRow.querySelectorAll('.offer-dot').forEach((d,i)=>d.classList.toggle('active',i===idx))}
   function buildCard(c){
     const el=document.createElement('div');el.className='offer-card';
-    el.innerHTML=`<img src="${c.img}" alt="${c.name}" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1546833998-877b37c2e5c6?w=600&auto=format&fit=crop&q=70'"><div class="offer-body"><div class="offer-header"><span class="offer-name">${c.name}</span><span class="combo-badge ${badgeCls[c.badge]}">${c.badgeLabel}</span></div><div class="offer-desc">${c.desc}</div></div><div class="offer-footer"><div class="offer-price-row"><span class="offer-new-price">${c.newPrice}</span><span class="offer-old-price">${c.oldPrice}</span><span class="offer-save-tag">${c.save}</span></div></div>`;
+    el.innerHTML=`<img src="${c.img}" alt="${c.name}" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1546833998-877b37c2e5c6?w=600&auto=format&fit=crop&q=70'">
+    
+    <div class="offer-body">
+      
+    <div class="offer-header">
+  <span class="offer-name">${c.name}</span>
+</div>
+    
+    <div class="offer-desc">${c.desc}</div></div><div class="offer-footer"><div class="offer-price-row">
+  ${c.newPrice ? `<span class="offer-new-price">${c.newPrice}</span>` : ''}
+</div>`;
     return el;
   }
   function startOfferProgress(onDone){
@@ -563,14 +586,13 @@ function makeSlide(dish){
 
 function renderText(dish){
   if(dish.type==='combo'){
-    starsRow.innerHTML='<span style="font-size:30px;margin-top:-20px;letter-spacing:.25em;text-transform:uppercase;color:#f59e0b;font-weight:700;">⏰ Limited Time Only</span>';
-    dishTitle.innerHTML='<span>Today\'s</span><span>Combo</span><span>Deals</span>';
+    starsRow.innerHTML='<span style="font-size:30px;font-style:italic;margin-top:-20px;letter-spacing:.15em;text-transform:uppercase;color:#f59e0b;font-weight:700;">⏰ Limited Time Only</span>';
+    dishTitle.innerHTML='<span>BIRYANI</span><span>OFFERS</span>';
     dishDesc.textContent=dish.description;
-    dishPrice.innerHTML='<span style="color:#4ade80;font-weight:700;letter-spacing:.06em;">Up to 29% OFF</span>';
+   
   } else {
     const filled=Math.floor(dish.rating);let html='';
     for(let i=0;i<5;i++){html+=`<svg viewBox="0 0 24 24" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" class="${i<filled?'star-filled':'star-empty'}"/></svg>`}
-    starsRow.innerHTML=`${html}<span class="rating-text">${dish.rating.toFixed(1)}</span>`;
     dishTitle.innerHTML=dish.name.split(' ').map(w=>`<span>${w}</span>`).join('');
     dishDesc.textContent=dish.description;dishPrice.textContent=dish.price;
   }
